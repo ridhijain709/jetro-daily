@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JETRO DAILY — Intelligence That Matters</title>
+    <meta name="description" content="JETRO DAILY: Your curated newspaper for AI, Tech, Consulting, Startups, and Business Intelligence. No nonsense, only signal.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;0,900;1,400;1,700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-logo">JETRO</div>
+            <div class="loading-tagline">Fetching intelligence...</div>
+            <div class="loading-bar">
+                <div class="loading-bar-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main App -->
+    <div id="app" class="app hidden">
+        <!-- Top Ticker Bar -->
+        <div class="ticker-bar">
+            <div class="ticker-label">LIVE PULSE</div>
+            <div class="ticker-track">
+                <div class="ticker-content" id="ticker-content">
+                    <!-- Populated by JS -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Header -->
+        <header class="header">
+            <div class="header-top">
+                <div class="header-date" id="header-date"></div>
+                <div class="header-brand">
+                    <div class="brand-accent">THE</div>
+                    <h1 class="brand-name">JETRO DAILY</h1>
+                    <div class="brand-tagline">Intelligence That Matters · No Nonsense · Pure Signal</div>
+                </div>
+                <div class="header-edition">
+                    <span class="edition-label">DIGITAL EDITION</span>
+                    <span class="edition-number" id="edition-number"></span>
+                </div>
+            </div>
+            <div class="header-rule"></div>
+            <nav class="nav" id="nav">
+                <button class="nav-btn active" data-category="all">ALL SIGNALS</button>
+                <button class="nav-btn" data-category="ai">AI & DEEP TECH</button>
+                <button class="nav-btn" data-category="startups">STARTUPS & VC</button>
+                <button class="nav-btn" data-category="consulting">CONSULTING</button>
+                <button class="nav-btn" data-category="tech">TECHNOLOGY</button>
+                <button class="nav-btn" data-category="business">BUSINESS & INDUSTRY</button>
+                <button class="nav-btn" data-category="education">LEARNING</button>
+            </nav>
+            <div class="header-rule thin"></div>
+        </header>
+
+        <!-- Breaking News Banner -->
+        <section class="breaking-section" id="breaking-section">
+            <div class="breaking-badge">
+                <span class="breaking-dot"></span>
+                BREAKING
+            </div>
+            <h2 class="breaking-headline" id="breaking-headline"></h2>
+            <p class="breaking-source" id="breaking-source"></p>
+        </section>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Hero Story -->
+            <section class="hero-section" id="hero-section">
+                <div class="hero-card" id="hero-card">
+                    <div class="hero-category" id="hero-category"></div>
+                    <h2 class="hero-title" id="hero-title"></h2>
+                    <p class="hero-excerpt" id="hero-excerpt"></p>
+                    <div class="hero-meta">
+                        <span class="hero-source" id="hero-source"></span>
+                        <span class="hero-time" id="hero-time"></span>
+                    </div>
+                    <a class="hero-link" id="hero-link" href="#" target="_blank" rel="noopener">READ FULL STORY →</a>
+                </div>
+            </section>
+
+            <!-- Quick Bites Section -->
+            <section class="section">
+                <div class="section-header">
+                    <h3 class="section-title">⚡ QUICK BITES</h3>
+                    <div class="section-line"></div>
+                </div>
+                <div class="quick-bites" id="quick-bites">
+                    <!-- Populated by JS -->
+                </div>
+            </section>
+
+            <!-- News Grid -->
+            <section class="section">
+                <div class="section-header">
+                    <h3 class="section-title" id="grid-title">📰 ALL SIGNALS</h3>
+                    <div class="section-line"></div>
+                    <div class="article-count" id="article-count"></div>
+                </div>
+                <div class="news-grid" id="news-grid">
+                    <!-- Populated by JS -->
+                </div>
+            </section>
+
+            <!-- Smart Streaks Section -->
+            <section class="section smart-section">
+                <div class="section-header">
+                    <h3 class="section-title">🧠 SMART STREAKS</h3>
+                    <div class="section-line"></div>
+                </div>
+                <p class="section-subtitle">Open your mind. Curated insights from the frontier.</p>
+                <div class="smart-grid" id="smart-grid">
+                    <!-- Populated by JS -->
+                </div>
+            </section>
+            <!-- Jargon Decoder Section -->
+            <section class="section jargon-section">
+                <div class="section-header">
+                    <h3 class="section-title">🗣️ JARGON DECODER</h3>
+                    <div class="section-line"></div>
+                    <span class="section-badge">DAILY DOSE</span>
+                </div>
+                <p class="section-subtitle">Consulting buzzwords meets internet culture. Decode the language of boardrooms and group chats.</p>
+                <div class="jargon-grid" id="jargon-grid">
+                    <!-- Populated by JS -->
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-brand">JETRO DAILY</div>
+            <div class="footer-tagline">No Nonsense. Only Signal. Curated for the intellectually hungry.</div>
+            <div class="footer-meta">
+                <span>Sources: TechCrunch · Hacker News · MIT Tech Review · VentureBeat · Consulting.us · ArXiv</span>
+            </div>
+            <div class="footer-copy">© 2026 JETRO DAILY · Built for minds that move industries</div>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
